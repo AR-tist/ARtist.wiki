@@ -9,7 +9,7 @@
  <summary>Hand tracking</summary>
   <ul>1. <a href=>Starting Guide<a/></ul>
   <ul>2. <a href=>API Documentation<a/></ul>
-  <ul><li><a href=>MediaPipe<a/></li></ul>
+  <ul><li><a href="https://github.com/AR-tist/ARtist/wiki/MediaPipe">MediaPipe<a/></li></ul>
  </details>
  
  <details>
