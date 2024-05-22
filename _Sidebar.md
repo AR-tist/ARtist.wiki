@@ -15,7 +15,7 @@
  
  <details>
  <summary>App</summary>
-  <ul>1. <a href=>Starting Guide<a/></ul>
+  <ul>1. <a href="https://github.com/AR-tist/ARtist/wiki/Starting-Guide">Starting Guide<a/></ul>
   <ul>2. <a href=>API Documentation<a/></ul>
   <ul><li><a href=>Android<a/></li></ul>
  </details>
