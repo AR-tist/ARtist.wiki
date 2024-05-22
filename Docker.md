@@ -1,0 +1,13 @@
+## Docker
+
+Used Computers
+
+'iRASC0': A computer in the server room on the first floor.
+An open external IP exists. 
+GC_Free_WiFi (AI Building) Internal Network.
+
+'Wdean': A computer in room 404.
+Accessible only with internal network.
+GC_Free_WiFi (AI Building) Internal Network.
+
+![ARtistDockerpng](https://github.com/AR-tist/ARtist/assets/118040860/c65699b6-7c64-4ec2-8d7a-28639b2ad9e3)
