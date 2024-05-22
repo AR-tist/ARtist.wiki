@@ -13,3 +13,18 @@ Accessible only with internal network.
 GC_Free_WiFi (AI Building) Internal Network.
 
 ![ARtistDockerpng](https://github.com/AR-tist/ARtist/assets/118040860/c65699b6-7c64-4ec2-8d7a-28639b2ad9e3)
+
+### Frontend Webserver In Docker
+
+**Dockerfile**
+
+`FROM nginx:latest`
+`COPY ./nginx/nginx.conf /etc/nginx/nginx.conf`
+`COPY ./nginx/sites-enabled /etc/nginx/sites-enabled/`
+`RUN rm -rf /etc/nginx/conf.d/`
+`COPY ./nginx/conf.d/ /etc/nginx/conf.d/`
+`COPY ./build /home/build/`
+`RUN chmod -R 777 /home/build`
+`EXPOSE 80`
+
+**Dockerfile**
