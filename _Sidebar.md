@@ -8,8 +8,7 @@
 
  <details>
  <summary>Hand tracking</summary>
-  <ul>1. <a href=>Starting Guide<a/></ul>
-  <ul>2. <a href=>API Documentation<a/></ul>
+  <ul>1. <a href=>API Documentation<a/></ul>
   <ul><li><a href="https://github.com/AR-tist/ARtist/wiki/MediaPipe">MediaPipe<a/></li></ul>
  </details>
  
@@ -31,8 +30,7 @@
 
  <details>
  <summary>Server</summary>
-  <ul>1. <a href=>Starting Guide<a/></ul>
-  <ul>2. <a href=>API Documentation<a/></ul>
+  <ul>1. <a href=>API Documentation<a/></ul>
   <ul><li><a href="https://github.com/AR-tist/ARtist/wiki/Docker">Docker<a/></li></ul>
   <ul><li><a href=>AWS<a/></li></ul>
   <ul><li><a href=>FastAPI<a/></li></ul>
