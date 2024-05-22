@@ -18,13 +18,42 @@ GC_Free_WiFi (AI Building) Internal Network.
 
 **Dockerfile**
 
-`FROM nginx:latest`
-`COPY ./nginx/nginx.conf /etc/nginx/nginx.conf`
-`COPY ./nginx/sites-enabled /etc/nginx/sites-enabled/`
-`RUN rm -rf /etc/nginx/conf.d/`
-`COPY ./nginx/conf.d/ /etc/nginx/conf.d/`
-`COPY ./build /home/build/`
-`RUN chmod -R 777 /home/build`
-`EXPOSE 80`
+```
+FROM nginx:latest
+
+COPY ./nginx/nginx.conf /etc/nginx/nginx.conf
+
+COPY ./nginx/sites-enabled /etc/nginx/sites-enabled/
+
+RUN rm -rf /etc/nginx/conf.d/
+COPY ./nginx/conf.d/ /etc/nginx/conf.d/
+
+
+COPY ./build /home/build/
+
+RUN chmod -R 777 /home/build
+
+EXPOSE 80
+```
+
+## Backend FastAPI, Mongodb In Docker
 
 **Dockerfile**
+
+```
+FROM tiangolo/uvicorn-gunicorn:python3.11
+
+COPY ./python/ /python
+
+WORKDIR /python/
+
+RUN pip install -r ./requirements.txt --no-cache-dir
+
+EXPOSE 80
+
+WORKDIR /python/source
+
+RUN mkdir -p /data
+
+CMD ["uvicorn", "main:app", "--host", "0.0.0.0", "--port", "80"]
+```
