@@ -15,14 +15,14 @@
  <details>
  <summary>App</summary>
   <ul>1. <a href="https://github.com/AR-tist/ARtist/wiki/Starting-Guide">Starting Guide<a/></ul>
-  <ul>2. <a href="https://github.com/AR-tist/ARtist/wiki/API-Documentation">API Documentation<a/></ul>
+  <ul>2. <a href="https://github.com/AR-tist/ARtist/wiki/API-Documentation#app">API Documentation<a/></ul>
   <ul><li><a href=>Android<a/></li></ul>
  </details>
 
  <details>
  <summary>Web</summary>
   <ul>1. <a href="https://github.com/AR-tist/ARtist/wiki/Starting-Guide">Starting Guide<a/></ul>
-  <ul>2. <a href="https://github.com/AR-tist/ARtist/wiki/API-Documentation">API Documentation<a/></ul>
+  <ul>2. <a href="https://github.com/AR-tist/ARtist/wiki/API-Documentation#web">API Documentation<a/></ul>
   <ul><li><a href=>Websocket<a/></li></ul>
   <ul><li><a href="https://github.com/AR-tist/ARtist/wiki/Tone.js">Tone.js<a/></li></ul>
   <ul><li><a href="https://github.com/AR-tist/ARtist/wiki/Magenta.js">Magenta.js<a/></li></ul>
@@ -30,7 +30,7 @@
 
  <details>
  <summary>Server</summary>
-  <ul>1. <a href="https://github.com/AR-tist/ARtist/wiki/API-Documentation">API Documentation<a/></ul>
+  <ul>1. <a href="https://github.com/AR-tist/ARtist/wiki/API-Documentation#server">API Documentation<a/></ul>
   <ul><li><a href="https://github.com/AR-tist/ARtist/wiki/Docker">Docker<a/></li></ul>
   <ul><li><a href=>AWS<a/></li></ul>
   <ul><li><a href=>FastAPI<a/></li></ul>
