@@ -8,7 +8,7 @@
 
  <details>
  <summary>Hand tracking</summary>
-  <ul>1. <a href="https://github.com/AR-tist/ARtist/wiki/API-Documentation">API Documentation<a/></ul>
+  <ul>1. <a href="https://github.com/AR-tist/ARtist/wiki/API-Documentation#hand-tracking">API Documentation<a/></ul>
   <ul><li><a href="https://github.com/AR-tist/ARtist/wiki/MediaPipe">MediaPipe<a/></li></ul>
  </details>
  
