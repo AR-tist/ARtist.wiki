@@ -37,5 +37,5 @@
   <ul><li><a href=>Nginx<a/></li></ul>
   <ul><li><a href=>Node.js<a/></li></ul>
   <ul><li><a href=>MongoDB<a/></li></ul>
-  <ul><li><a href=>Jenkins<a/></li></ul>
+  <ul><li><a href="https://github.com/AR-tist/ARtist/wiki/Jenkins">Jenkins<a/></li></ul>
  </details>
