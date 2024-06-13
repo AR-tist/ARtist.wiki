@@ -1,6 +1,6 @@
 # AR-Tist
 
-<img src = https://github.com/AR-tist/ARtist/blob/main/assets/ARTIST3.png" width="300" height="300">
+<img src="https://github.com/AR-tist/ARtist/blob/main/assets/ARTIST3.png" width="300" height="300">
 
 ## About AR-tist
 
