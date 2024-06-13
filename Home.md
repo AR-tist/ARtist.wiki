@@ -1,6 +1,6 @@
 # AR-Tist
 
-![](assets/ARTIST3.png)
+![](https://github.com/AR-tist/ARtist/blob/main/assets/ARTIST3.png)
 
 ## About AR-tist
 
