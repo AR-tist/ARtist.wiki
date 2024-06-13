@@ -1,6 +1,16 @@
 # AR-Tist
 
-<img src="https://github.com/AR-tist/ARtist/blob/main/assets/ARTIST3.png" width="300" height="300">
+<table>
+  <tr>
+    <td>
+      <img src="https://github.com/AR-tist/ARtist/blob/main/assets/ARTIST3.png" width="300" height="300">
+    </td>
+    <td style="text-align:center; vertical-align:middle; text-align:center;">
+      <b>AR-tist</b><br/>Play piano with your friends, anytime, anywhere, no instrument required.
+    </td>
+  </tr>
+</table>
+
 
 ## About AR-tist
 
