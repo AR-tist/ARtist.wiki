@@ -1,5 +1,6 @@
 # AR-Tist
-![](assets/ARTIST3.png) | 소개글
+![](assets/ARTIST3.png)
+
 ## About AR-tist
 
 The "AR-tist" project aims to create a web platform that allows anyone to play piano and jam together in real-time, regardless of their musical background or access to physical instruments. By leveraging Augmented Reality (AR), MIDI conversion, and real-time multiplayer features, AR-tist breaks down the barriers to entry in the world of music making. 
