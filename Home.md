@@ -9,7 +9,7 @@ This platform distinguishes itself with three core features:
 2.  **Ease of Use**: AR-tist replaces traditional sheet music with intuitive, visually engaging MIDI notes. This removes the need for users to learn how to read sheet music, making music more accessible to beginners. Additionally, AR-tist offers a unique MP3 to MIDI conversion feature, enabling users to play along to their favorite songs without having to search for sheet music.
 3.  **Social Interaction**: AR-tist fosters a collaborative and engaging environment through its real-time multiplayer feature. Users can invite friends to jam together, regardless of their location.
 
-### Core Technologies: 
+## Core Technologies
 
 #### Backend:
 
@@ -25,7 +25,7 @@ This platform distinguishes itself with three core features:
 
 *   **Real-time 3D Hand Tracking (MediaPipe on Android):** Utilizes MediaPipe's BlazePalm model to accurately track hand movements and depth information, allowing users to interact with the virtual piano using their hands.
 
-### Tech Stack
+## Tech Stack
 
 | Technology                  | Application | Backend | Model                         | Others |
 | --------------------------- | ----------- | -------- | ------------------------------- | ------ |
@@ -35,9 +35,9 @@ This platform distinguishes itself with three core features:
 | Node.js                     |              | ✅        |                                 |        |
 | Websocket                  |              | ✅        |                                 |        |
 | MediaPipe (Hand Tracking) | ✅            |          | BlazePalm                      |        |
-| Music Transcription Model   |              | ✅        | Onsets and Frames (example)   |        |
+| Music Transcription Model   |              | ✅        | Onsets and Frames    |        |
 
-### Team Members
+## Team Members
 
 | Name              | Role                                   | Github                                | Email                      |
 | ----------------- | -------------------------------------- | ------------------------------------- | -------------------------- |
