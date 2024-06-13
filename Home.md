@@ -9,9 +9,12 @@ The "AR-tist" project aims to create a web platform that allows anyone to play p
 
 This platform distinguishes itself with three core features:
 
-1.  **Accessibility**: AR-tist eliminates the need for a physical piano with its AR piano feature. Users can simply use their webcam to experience playing a virtual piano through hand tracking technology. Additionally, users can opt to play with a computer keyboard or MIDI device for a more traditional playing experience.
-2.  **Ease of Use**: AR-tist replaces traditional sheet music with intuitive, visually engaging MIDI notes. This removes the need for users to learn how to read sheet music, making music more accessible to beginners. Additionally, AR-tist offers a unique MP3 to MIDI conversion feature, enabling users to play along to their favorite songs without having to search for sheet music.
-3.  **Social Interaction**: AR-tist fosters a collaborative and engaging environment through its real-time multiplayer feature. Users can invite friends to jam together, regardless of their location.
+-  **Accessibility**
+AR-tist eliminates the need for a physical piano with its AR piano feature. Users can simply use their webcam to experience playing a virtual piano through hand tracking technology. Additionally, users can opt to play with a computer keyboard or MIDI device for a more traditional playing experience.
+-  **Ease of Use**
+AR-tist replaces traditional sheet music with intuitive, visually engaging MIDI notes. This removes the need for users to learn how to read sheet music, making music more accessible to beginners. Additionally, AR-tist offers a unique MP3 to MIDI conversion feature, enabling users to play along to their favorite songs without having to search for sheet music.
+-  **Social Interaction**
+AR-tist fosters a collaborative and engaging environment through its real-time multiplayer feature. Users can invite friends to jam together, regardless of their location.
 
 ## Core Technologies
 
