@@ -1,7 +1,6 @@
 # AR-Tist
 
-![title](https://github.com/AR-tist/ARtist/blob/main/assets/ARTIST3.png){: width="50" height="50"}
-<img src="/img/myImg.png](https://github.com/AR-tist/ARtist/blob/main/assets/ARTIST3.png" width="300" height="300">
+<img src = https://github.com/AR-tist/ARtist/blob/main/assets/ARTIST3.png" width="300" height="300">
 
 ## About AR-tist
 
