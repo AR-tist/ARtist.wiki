@@ -13,17 +13,17 @@ This platform distinguishes itself with three core features:
 
 ## Core Technologies
 
-#### Backend:
+#### Backend
 
 *   **MIDI Conversion (Music Transcription):** Extracts musical notes from audio files and converts them into MIDI format, enabling users to interact with their favorite songs in a novel way.
 *   **Real-time Communication (Websocket, Node.js):** Facilitates seamless real-time interaction between multiple players during jam sessions, creating a collaborative and engaging experience.
 
-#### Frontend:
+#### Frontend
 
 *   **2D Animation (Phaser, Javascript):** Powers the interactive and visually appealing MIDI note visualization, providing an engaging and intuitive way for users to follow along with the music.
 *   **User Interface (React):** Enables a responsive and user-friendly web interface for navigating the platform and accessing its diverse features.
 
-#### AR Piano:
+#### AR Piano
 
 *   **Real-time 3D Hand Tracking (MediaPipe on Android):** Utilizes MediaPipe's BlazePalm model to accurately track hand movements and depth information, allowing users to interact with the virtual piano using their hands.
 
