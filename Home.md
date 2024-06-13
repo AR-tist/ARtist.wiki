@@ -50,5 +50,3 @@ This platform distinguishes itself with three core features:
 | 변상연 (Byeon Sangyeon) | Phone Communication, Multiplay         | [https://github.com/ideawolf](https://github.com/ideawolf)    | jiakang@gachon.ac.kr    |
 | 정민규 (Jeong Mingyu) | Multiplay, AR Input                  | [https://github.com/Jaezic](https://github.com/Jaezic)       | jkg7170@gachon.ac.kr    |
 | 이준엽 (Lee Joonyeob) | MP3 to MIDI file conversion, AR Input | [https://github.com/joonyeoblee](https://github.com/joonyeoblee) | donggak0617@gachon.ac.kr | 
-
-This structure provides a concise overview of the AR-tist project in English using Markdown. Feel free to customize this further with specific links, details about the project, and any additional information you would like to include. 
