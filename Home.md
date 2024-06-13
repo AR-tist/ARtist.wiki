@@ -1,6 +1,6 @@
 # AR-Tist
 
-![](https://github.com/AR-tist/ARtist/blob/main/assets/ARTIST3.png)
+![title](https://github.com/AR-tist/ARtist/blob/main/assets/ARTIST3.png){: width="50" height="50"}
 
 ## About AR-tist
 
