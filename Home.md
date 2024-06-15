@@ -52,7 +52,7 @@ AR-tist fosters a collaborative and engaging environment through its real-time m
 | React                       | ✅            |          |                                 |
 | Phaser.js                    | ✅            |          |                                 |
 | JavaScript                  | ✅            | ✅        |                                 |
-| Node.js                     |              | ✅        |                                 |        
+| FastAPI                     |              | ✅        |                                 |        
 | Websocket                  |              | ✅        |                                 |        
 | MediaPipe (Hand Tracking) | ✅            |          | BlazePalm                      |        
 | Music Transcription Model   |              | ✅        | Onsets and Frames    |        
