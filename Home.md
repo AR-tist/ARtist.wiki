@@ -6,7 +6,8 @@
       <img src="https://github.com/AR-tist/ARtist/blob/main/assets/ARTIST3.png" width="300" height="300">
     </td>
     <td style="text-align:center; vertical-align:middle; text-align:center;">
-      <h3>AR-tist</h3>Play piano with your friends, anytime, anywhere, no instrument required.[HomePage](https://ar-tist.kro.kr/)
+      <h3>AR-tist</h3>Play piano with your friends, anytime, anywhere, no instrument required.
+[HomePage](https://ar-tist.kro.kr/)
     </td>
   </tr>
 </table>
